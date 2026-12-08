@@ -118,7 +118,7 @@ idea what your EVM address is.
 | | |
 | --- | --- |
 | No key | 30 req/min per IP, plus 120 `/status` polls/min |
-| [Free key](https://docs.ravn.exchange/tools/get-api-key), instant, no review | 120 req/min, plus 480 `/status` polls/min |
+| [Free key from the RAVN team](https://docs.ravn.exchange/tools/get-api-key) | 120 req/min, plus 480 `/status` polls/min |
 
 Status polls have a budget of their own (4× your limit). Every rate-limited response carries `X-RateLimit-Limit`,
 `X-RateLimit-Remaining` and `X-RateLimit-Reset` (epoch seconds), and a `429` adds `Retry-After`.
